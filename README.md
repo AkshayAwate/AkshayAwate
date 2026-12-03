@@ -12,7 +12,7 @@
 
 **OSS contributions:**
 1. https://github.com/dsx-ai-factory/nvke/pull/2505
-2. 
+2. https://github.com/dsx-ai-factory/nvke/pull/
 3. https://github.com/SigNoz/signoz/pull/1410
 4. https://github.com/grafana/phlare/pull/566
 5. https://github.com/featurehub-io/featurehub-go-sdk/pull/19
