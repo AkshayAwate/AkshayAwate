@@ -17,10 +17,10 @@
 2. https://github.com/dsx-ai-factory/nvke/pull/2573
 
 **Grafana**:
-5. https://github.com/grafana/phlare/pull/566
 3. https://github.com/SigNoz/signoz/pull/1410
-6. https://github.com/featurehub-io/featurehub-go-sdk/pull/19
-7. https://github.com/inqueryio/inquery/pull/25
+4. https://github.com/grafana/phlare/pull/566
+5. https://github.com/featurehub-io/featurehub-go-sdk/pull/19
+6. https://github.com/inqueryio/inquery/pull/25
 
 **Issue's discussion/solutions:**
 1. https://github.com/grafana/grafana/issues/63358
