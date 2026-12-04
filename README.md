@@ -11,14 +11,16 @@
 - 🤝 <em> I’m looking to collaborate on OpenTelemetry, Python3, Go, Rust </em>
 
 **OSS contributions:**
+
 **NVIDIA**:
 1. https://github.com/dsx-ai-factory/nvke/pull/2505
 2. https://github.com/dsx-ai-factory/nvke/pull/2573
-3. https://github.com/SigNoz/signoz/pull/1410
+
 **Grafana:**
-4. https://github.com/grafana/phlare/pull/566
-5. https://github.com/featurehub-io/featurehub-go-sdk/pull/19
-6. https://github.com/inqueryio/inquery/pull/25
+5. https://github.com/grafana/phlare/pull/566
+3. https://github.com/SigNoz/signoz/pull/1410
+6. https://github.com/featurehub-io/featurehub-go-sdk/pull/19
+7. https://github.com/inqueryio/inquery/pull/25
 
 **Issue's discussion/solutions:**
 1. https://github.com/grafana/grafana/issues/63358
