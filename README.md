@@ -15,6 +15,7 @@
 **NVIDIA**:
 1. https://github.com/dsx-ai-factory/nvke/pull/2505
 2. https://github.com/dsx-ai-factory/nvke/pull/2573
+3. https://github.com/dsx-ai-factory/fleet-intelligence-agent/issues/344
 
 **Grafana**:
 1. https://github.com/SigNoz/signoz/pull/1410
