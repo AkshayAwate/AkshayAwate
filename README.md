@@ -32,4 +32,5 @@
 
 **Here are my research on International Journal includes**
 1. https://ijnrd.org/papers/IJNRD2611304.pdf
+2. https://ijnrd.org/papers/IJNRD2611347.pdf
 
